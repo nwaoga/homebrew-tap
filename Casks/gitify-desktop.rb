@@ -1,9 +1,9 @@
 cask "gitify-desktop" do
   arch arm: "arm64", intel: "x64"
 
-  version "2.1.0"
-  sha256 arm:   "8ed5551a2fa1d63a649730183b24b2a836441b38600b7036a76caaffbaa073ec",
-         intel: "0217ed55201748c331e980471cbbb655bc58499a40b74d8b93ff7458d3c00267"
+  version "3.0.0"
+  sha256 arm:   "eacacea49a15634caa318017a30aa2ae88a581b99f6c48d5352bb2d04d5e5584",
+         intel: "c670e6c7bdec6691953e777d68fe153cfff78ee0c0dccba7df54fc45e15e41f1"
 
   url "https://github.com/nwaoga/gitify-downloads/releases/download/v#{version}/Gitify-#{version}-#{arch}.dmg"
   name "Gitify"
